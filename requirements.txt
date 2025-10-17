@@ -1,0 +1,9 @@
+telethon
+fastapi
+uvicorn
+requests
+ffmpeg-python
+python-dotenv
+aiofiles
+gspread
+airtable-python-wrapper
